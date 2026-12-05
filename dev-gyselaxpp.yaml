@@ -8,12 +8,30 @@ spack:
       enable: true
       allow_network: true
       allow_read:
-        - /
+        - /etc/passwd
+        - /etc/group
+        - /etc/nsswitch.conf
+        - /etc/hosts
+        - /etc/resolv.conf        # symlink: Spack allows the target in /run
+        - /etc/os-release         # symlink to /usr/lib/os-release
+        - /etc/lsb-release
+        - /etc/debian_version
+        - /etc/ssl/certs          # only for builds that use the network
+        - /usr/bin
+        - /usr/include
+        - /usr/lib
+        - /usr/libexec
+        - /usr/sbin
+        - /usr/share
+        - /home/runner/work/dev-spack/dev-spack/.spack-env
+        - /home/runner/work/dev-spack/dev-spack/spack-packages
+        - /home/runner/work/dev-spack/dev-spack/spack/etc
+        - /home/runner/work/dev-spack/dev-spack/spack/lib
       allow_write:
         - /home/runner
   mirrors:
     local-buildcache:
-      url: oci://ghcr.io/tpadioleau/dev-spack-ubuntu-26.04
+      url: oci://ghcr.io/tpadioleau/dev-spack-ubuntu-sandbox-26.04
       binary: true
       source: false
       signed: false
@@ -36,6 +54,9 @@ spack:
       require: 'gcc@15.2'
     fortran:
       require: 'gcc@15.2'
+    arrow:
+      require:
+        - '~mimalloc'
     py-dask:
       prefer:
         - '~dataframe'
