@@ -8,10 +8,25 @@ spack:
       enable: true
       allow_network: false
       allow_read:
-        - /
+        - /etc/debian_version
+        - /etc/group
+        - /etc/lsb-release
+        - /etc/nsswitch.conf
+        - /etc/os-release
+        - /etc/passwd
+        - /usr/bin
+        - /usr/include
+        - /usr/lib
+        - /usr/libexec
+        - /usr/sbin
+        - /usr/share
+        - /home/runner/work/dev-spack/dev-spack/.spack-env
+        - /home/runner/work/dev-spack/dev-spack/spack-packages
+        - /home/runner/work/dev-spack/dev-spack/spack/etc
+        - /home/runner/work/dev-spack/dev-spack/spack/lib
   mirrors:
     local-buildcache:
-      url: oci://ghcr.io/tpadioleau/dev-spack-ubuntu-26.04
+      url: oci://ghcr.io/tpadioleau/dev-spack-ubuntu-sandbox-26.04
       binary: true
       source: false
       signed: false

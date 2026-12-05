@@ -14,5 +14,5 @@ do
   spack env create ${env} ${root}/dev-${env}.yaml
   spack --env ${env} repo update
   spack --env ${env} buildcache list
-  spack --env ${env} install --include-build-deps --use-buildcache only
+  spack --env ${env} install --use-buildcache only
 done

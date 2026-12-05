@@ -48,7 +48,7 @@ jobs:
         run: |
           spack bootstrap now
           spack env create . ${{matrix.env}}
-          spack --env . config add config:install_tree:padded_length:128
+          spack --env . config add config:install_tree:padded_length:256
           spack --env . repo update
           spack --env . buildcache list
       - name: Install
