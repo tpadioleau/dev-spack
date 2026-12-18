@@ -41,7 +41,7 @@ jobs:
       - name: Set up Spack
         uses: spack/setup-spack@16b756799ede8b28951287f89bcd3fdb32ec1ca3  # v3.0.0
         with:
-          spack_ref: v1.2.2
+          spack_ref: v1.2.3
           buildcache: true
       - name: Prepare environment
         shell: spack-bash {0}
