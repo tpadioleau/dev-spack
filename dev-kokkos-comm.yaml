@@ -51,7 +51,7 @@ spack:
       require: 'gcc@15.2'
   repos:
     builtin:
-      tag: v2026.10.1
+      branch: releases/v2026.12
   specs:
     - 'cxx'
     - 'cmake@4.4'

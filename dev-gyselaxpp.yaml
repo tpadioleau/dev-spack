@@ -66,9 +66,9 @@ spack:
   repos:
     patches:
       git: https://github.com/gyselax/spack.git
-      commit: 7f19e5e7b2f68939b3eefdc14b9472e6e3df374a
+      commit: 6e6337c86ec10d39b45cba4f7a38956d78aac0bd
     builtin:
-      tag: v2026.10.1
+      branch: releases/v2026.12
   specs:
     - 'cxx'
     - 'cmake@4.4'
