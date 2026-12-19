@@ -36,7 +36,7 @@ spack:
   packages:
     all:
       require:
-        - 'target=x86_64'
+        - 'target=x86_64_v3'
       prefer:
         - '~cuda'
         - '~rocm'
@@ -54,8 +54,8 @@ spack:
       branch: releases/v2026.12
   specs:
     - 'cxx'
-    - 'cmake@4.4'
-    - 'kokkos@5.2'
+    - 'cmake@4.5'
+    - 'kokkos@5.3'
     - 'ninja@1.13'
   view:
     default:

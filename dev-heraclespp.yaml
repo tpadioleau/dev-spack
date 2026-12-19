@@ -38,7 +38,7 @@ spack:
   packages:
     all:
       require:
-        - 'target=x86_64'
+        - 'target=x86_64_v3'
       prefer:
         - '~cuda'
         - '~rocm'
@@ -56,21 +56,21 @@ spack:
       branch: releases/v2026.12
   specs:
     - 'cxx'
-    - 'benchmark@1.9 ~performance_counters'
-    - 'cmake@4.4'
-    - 'doxygen@1.17'
+    - 'benchmark@1.10 ~performance_counters'
+    - 'cmake@4.5'
+    - 'doxygen@1.18'
     - 'googletest@1.18'
     - 'hdf5@1.14 +mpi'
-    - 'kokkos@5.2'
-    - 'kokkos-tools@5.2'
+    - 'kokkos@5.3'
+    - 'kokkos-tools@5.3'
     - 'ninja@1.13'
     - 'openmpi@5.0'
-    - 'paraconf@1.0'
-    - 'pdi@1.11'
-    - 'pdiplugin-decl-hdf5@1.11 +mpi'
-    - 'pdiplugin-mpi@1.11'
-    - 'pdiplugin-set-value@1.11'
-    - 'pdiplugin-trace@1.11'
+    - 'paraconf@1.2'
+    - 'pdi@1.13'
+    - 'pdiplugin-decl-hdf5@1.13 +mpi'
+    - 'pdiplugin-mpi@1.13'
+    - 'pdiplugin-set-value@1.13'
+    - 'pdiplugin-trace@1.13'
     - 'py-h5py@3.16'
     - 'py-matplotlib@3.11'
     - 'py-numpy@2.4'

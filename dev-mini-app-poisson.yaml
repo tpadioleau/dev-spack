@@ -38,7 +38,7 @@ spack:
   packages:
     all:
       require:
-        - 'target=x86_64'
+        - 'target=x86_64_v3'
       prefer:
         - '~cuda'
         - '~rocm'
@@ -71,7 +71,7 @@ spack:
       branch: releases/v2026.12
   specs:
     - 'cxx'
-    - 'cmake@4.4'
+    - 'cmake@4.5'
     - 'gyselalibxx@0.8'
     - 'ninja@1.13'
   view:

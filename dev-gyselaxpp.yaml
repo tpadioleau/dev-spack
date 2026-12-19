@@ -41,7 +41,7 @@ spack:
   packages:
     all:
       require:
-        - 'target=x86_64'
+        - 'target=x86_64_v3'
       prefer:
         - '~cuda'
         - '~rocm'
@@ -71,24 +71,24 @@ spack:
       branch: releases/v2026.12
   specs:
     - 'cxx'
-    - 'cmake@4.4'
+    - 'cmake@4.5'
     - 'ddc@0.17 +fft +pdi +splines'
     - 'ginkgo@1.11'
     - 'gmgpolar@2.4'
     - 'googletest@1.18 +gmock'
-    - 'kokkos@5.2'
-    - 'kokkos-kernels@5.2'
-    - 'kokkos-tools@5.2'
+    - 'kokkos@5.3'
+    - 'kokkos-kernels@5.3'
+    - 'kokkos-tools@5.3'
     - 'koliop@01.1'
     - 'ninja@1.13'
     - 'openblas@0.3'
     - 'openmpi@5.0'
-    - 'paraconf@1.0'
-    - 'pdi@1.11'
-    - 'pdiplugin-decl-hdf5@1.11 +mpi'
-    - 'pdiplugin-decl-netcdf@1.11 +mpi'
-    - 'pdiplugin-mpi@1.11'
-    - 'pdiplugin-pycall@1.11'
+    - 'paraconf@1.2'
+    - 'pdi@1.13'
+    - 'pdiplugin-decl-hdf5@1.13 +mpi'
+    - 'pdiplugin-decl-netcdf@1.13 +mpi'
+    - 'pdiplugin-mpi@1.13'
+    - 'pdiplugin-pycall@1.13'
     - 'py-dask@2026.3 +distributed'
     - 'py-gysmc'
     - 'py-h5py@3.16'
