@@ -26,6 +26,9 @@ spack:
         - /home/runner/work/dev-spack/dev-spack/spack/lib
       allow_write:
         - /home/runner
+  env_vars:
+    set:
+      CMAKE_GENERATOR: 'Ninja'
   mirrors:
     local-buildcache:
       url: oci://ghcr.io/tpadioleau/dev-spack-ubuntu-sandbox-26.04

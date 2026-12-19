@@ -24,6 +24,9 @@ spack:
         - /home/runner/work/dev-spack/dev-spack/spack-packages
         - /home/runner/work/dev-spack/dev-spack/spack/etc
         - /home/runner/work/dev-spack/dev-spack/spack/lib
+  env_vars:
+    set:
+      CMAKE_GENERATOR: 'Ninja'
   mirrors:
     local-buildcache:
       url: oci://ghcr.io/tpadioleau/dev-spack-ubuntu-sandbox-26.04
@@ -56,6 +59,7 @@ spack:
     - 'cxx'
     - 'cmake@4.5'
     - 'googletest@1.18 +gmock'
+    - 'ninja@1.13'
   view:
     default:
       projections:
